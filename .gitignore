@@ -1,0 +1,38 @@
+# --- Python / Backend ---
+venv/
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtualenvs (alternativos)
+.env/
+.venv/
+env/
+ENV/
+
+# Local config / secrets
+*.env
+*.env.local
+.DS_Store
+
+# --- Node / Frontend (Vite + React) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/package-lock.json
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Cursor / workspace metadata ---
+.cursor/
