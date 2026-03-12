@@ -1,2 +1,3 @@
 # BTC En tiempo real
-<img width="483" height="543" alt="Captura de pantalla 2026-03-12 113941" src="https://github.com/user-attachments/assets/863e75d4-1243-4f3d-a9b9-720b1bea1e5b" />
+
+<img width="477" height="564" alt="Captura de pantalla 2026-03-12 114627" src="https://github.com/user-attachments/assets/c00dad88-e8b6-4f95-9f79-a40e6881b209" />
